@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T03:19:06.846Z",
+  "generated_at": "2026-11-30T03:21:36.598Z",
   "source": {
     "dataset": "rappelconso-v2-gtin-espaces",
     "api": "https://data.economie.gouv.fr/api/explore/v2.1/catalog/datasets/rappelconso-v2-gtin-espaces/records",
@@ -8,7 +8,7 @@
   },
   "publication_policy": "file d'attente : au plus 1 nouvelle(s) fiche(s) par jour UTC (published_at)",
   "api_total_count": 19347,
-  "count": 65,
+  "count": 66,
   "categories": [
     {
       "name": "alimentation",
@@ -28,6 +28,11 @@
     {
       "name": "autres",
       "slug": "autres",
+      "count": 1
+    },
+    {
+      "name": "maison-habitat",
+      "slug": "maison-habitat",
       "count": 1
     },
     {
@@ -101,6 +106,36 @@
       "source_url": "https://rappel.conso.gouv.fr/fiche-rappel/24209/interne",
       "verified_at": "2026-11-29T03:19:06.846Z",
       "published_at": "2026-11-29T03:19:06.846Z"
+    },
+    {
+      "id": "24202",
+      "rappel_guid": "886b8850-7d61-4acf-bc84-f376bba62dd6",
+      "numero_fiche": "2026-11-0207",
+      "libelle": "chaise pivotante elise",
+      "marque_produit": "4 pieds",
+      "modeles_ou_references": "chaise elise",
+      "categorie_produit": "maison-habitat",
+      "sous_categorie_produit": "mobilier",
+      "motif_rappel": "en raison de la construction de l’assise, une tige métallique peut se déplacer dans l’assise et la ¤transpercer après plusieurs utilisations",
+      "risques_encourus": "blessures",
+      "preconisations_sanitaires": null,
+      "conduites_a_tenir": [
+        "ne plus utiliser le produit",
+        "rapporter le produit au point de vente",
+        "contacter le point de vente"
+      ],
+      "distributeurs": "4 pieds, 24 magasins (dont le magasin de noyelles godault qui a fermé fin septembre) et site e commerce",
+      "zone_geographique_de_vente": "france entière",
+      "modalites_de_compensation": "echange",
+      "date_publication": "2026-11-27T15:26:09+00:00",
+      "date_de_fin_de_la_procedure_de_rappel": null,
+      "lien_officiel": "https://rappel.conso.gouv.fr/fiche-rappel/24202/interne",
+      "lien_affichette": "https://rappel.conso.gouv.fr/affichettepdf/24202/interne",
+      "image": "https://rappel.conso.gouv.fr/image/8292b06c-9de9-4fff-8dc6-759725a04d8d.jpg",
+      "nature_juridique_rappel": "volontaire (sans arrêté préfectoral)",
+      "source_url": "https://rappel.conso.gouv.fr/fiche-rappel/24202/interne",
+      "verified_at": "2026-11-30T03:21:36.598Z",
+      "published_at": "2026-11-30T03:21:36.598Z"
     },
     {
       "id": "24195",
