@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T03:21:36.598Z",
+  "generated_at": "2026-12-01T03:23:00.608Z",
   "source": {
     "dataset": "rappelconso-v2-gtin-espaces",
     "api": "https://data.economie.gouv.fr/api/explore/v2.1/catalog/datasets/rappelconso-v2-gtin-espaces/records",
@@ -7,13 +7,13 @@
     "portal": "https://rappel.conso.gouv.fr/"
   },
   "publication_policy": "file d'attente : au plus 1 nouvelle(s) fiche(s) par jour UTC (published_at)",
-  "api_total_count": 19347,
-  "count": 66,
+  "api_total_count": 19364,
+  "count": 67,
   "categories": [
     {
       "name": "alimentation",
       "slug": "alimentation",
-      "count": 56
+      "count": 57
     },
     {
       "name": "bébés-enfants (hors alimentaire)",
@@ -42,6 +42,35 @@
     }
   ],
   "records": [
+    {
+      "id": "24223",
+      "rappel_guid": "e51b4f75-b6ce-405e-9a04-7351eb3deaa1",
+      "numero_fiche": "2026-11-0228",
+      "libelle": "viande de chèvre au goût fumé (goat meat smoked)",
+      "marque_produit": "efp",
+      "modeles_ou_references": "item n° : dv7092",
+      "categorie_produit": "alimentation",
+      "sous_categorie_produit": "viandes",
+      "motif_rappel": "présence de escherichia coli productrice de shiga toxine.",
+      "risques_encourus": "escherichia coli shiga toxinogène (stec)",
+      "preconisations_sanitaires": "les escherichia coli shiga toxinogène (stec) peuvent entraîner dans la semaine qui suit la consommation de produits contaminés, des diarrhées parfois sanglantes, des douleurs abdominales et des vomissements, accompagnés ou non de fièvre. ces symptômes peuvent être suivis (5 à 8% des cas) de complications rénales sévères, principalement chez les enfants. les personnes qui auraient consommé les produits mentionnés ci-dessus et qui présenteraient ce type de symptômes sont invitées à consulter sans délai leur médecin traitant en lui signalant cette consommation ainsi que le lieu et la date d'achat. en l'absence de symptôme dans les 15 jours après la consommation des produits concernés, il est inutile de s'inquiéter et de consulter un médecin. d'une façon générale, les autorités sanitaires rappellent que par précaution pour les populations plus sensibles comme les enfants, les personnes âgées ou immunodéprimées, les femmes enceintes, il est recommandé de cuire à cœur (70°c) les viandes hachées et les produits à base de viande hachée. il faut également éviter la consommation de lait cru et de produits au lait cru. il faut préférer les fromages à pâte pressée cuite (type emmental, comté, etc.), les fromages fondus à tartiner et les fromages au lait pasteurisé. il faut éviter également la consommation de produits crus ou insuffisamment cuits à base de farine (pâtes à cookies, pâtes à pizza …). les végétaux devraient être lavés soigneusement ou épluchés ou cuits avant d'être consommés.",
+      "conduites_a_tenir": [
+        "ne plus consommer",
+        "ne plus utiliser le produit"
+      ],
+      "distributeurs": "épiceries",
+      "zone_geographique_de_vente": "cote-d'or (21)|haute-garonne (31)|indre-et-loire (37)|isere (38)|oise (60)|savoie (73)|paris (75)|haute-vienne (87)",
+      "modalites_de_compensation": "autre (voir informations complémentaires)",
+      "date_publication": "2026-11-30T17:28:15+00:00",
+      "date_de_fin_de_la_procedure_de_rappel": null,
+      "lien_officiel": "https://rappel.conso.gouv.fr/fiche-rappel/24223/interne",
+      "lien_affichette": "https://rappel.conso.gouv.fr/affichettepdf/24223/interne",
+      "image": "https://rappel.conso.gouv.fr/image/29a79930-920c-419f-8dfb-610b3a231cf4.jpg",
+      "nature_juridique_rappel": "volontaire (sans arrêté préfectoral)",
+      "source_url": "https://rappel.conso.gouv.fr/fiche-rappel/24223/interne",
+      "verified_at": "2026-12-01T03:23:00.608Z",
+      "published_at": "2026-12-01T03:23:00.608Z"
+    },
     {
       "id": "24210",
       "rappel_guid": "9ce49f68-f2e5-4d68-b93a-8cdbfe363aa4",
