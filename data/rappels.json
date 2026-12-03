@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T03:25:28.967Z",
+  "generated_at": "2026-12-03T00:05:47.285Z",
   "source": {
     "dataset": "rappelconso-v2-gtin-espaces",
     "api": "https://data.economie.gouv.fr/api/explore/v2.1/catalog/datasets/rappelconso-v2-gtin-espaces/records",
@@ -7,13 +7,13 @@
     "portal": "https://rappel.conso.gouv.fr/"
   },
   "publication_policy": "file d'attente : au plus 1 nouvelle(s) fiche(s) par jour UTC (published_at)",
-  "api_total_count": 19368,
-  "count": 68,
+  "api_total_count": 19377,
+  "count": 69,
   "categories": [
     {
       "name": "alimentation",
       "slug": "alimentation",
-      "count": 58
+      "count": 59
     },
     {
       "name": "bébés-enfants (hors alimentaire)",
@@ -42,6 +42,34 @@
     }
   ],
   "records": [
+    {
+      "id": "24247",
+      "rappel_guid": "0a2efeee-b5e6-47bb-8459-3c00c1a96ca1",
+      "numero_fiche": "2026-12-0020",
+      "libelle": "tartinables, lentilles et pois chiches cuisinés",
+      "marque_produit": "la ferme de charlin",
+      "modeles_ou_references": "tartinable ¤lentilles cuisinées à la graisse de canard et lardons¤pois chiches cuisinés à la provençale¤pois chiches cuisinées sauce colombo",
+      "categorie_produit": "alimentation",
+      "sous_categorie_produit": "plats préparés et snacks",
+      "motif_rappel": "l'appertisation ou la pasteurisation par l'établissement  délices de sologne  représenté par mr nicolas valleye est non conforment à la réglementation en vigueur.",
+      "risques_encourus": "clostridium botulinum (agent responsable du botulisme)|autres contaminants biologiques",
+      "preconisations_sanitaires": "le botulisme est une maladie rare qui résulte le plus souvent de la consommation d'un aliment contaminé contenant de la toxine botulique produite par clostridium botulinum. cette toxine se développe notamment dans les conserves ou les produits de charcuterie de fabrication familiale ou artisanale pour lesquelles le procédé de stérilisation n'a pas été maîtrisé ou la chaîne du froid n’a pas été respectée. l'intoxication botulique est caractérisée par des signes neurologiques : sensation de vision floue, paupières tombantes, troubles de la parole, difficulté à avaler, sécheresse de la bouche, faiblesse musculaire. les symptômes apparaissent généralement 12 à 72 heures après l'ingestion d'un aliment contaminé, mais ils peuvent se développer plus tardivement jusqu'à 10 jours. les personnes qui auraient consommé les produits concernés par ce rappel et qui présenteraient ce type de symptômes neurologiques dans les 10 jours après consommation sont invitées à consulter sans délai leur médecin traitant, en lui signalant cette consommation ainsi que le lieu et la date d'achat. en l’absence de symptôme dans les 10 jours après la dernière consommation de ces produits, il est inutile de s’inquiéter et de consulter un médecin.¤en complément, nous suggérons de consulter https://agriculture.gouv.fr/le-botulisme.¤d'une façon générale, les autorités sanitaires rappellent que pour éviter tout risque sanitaire, et notamment le botulisme, il est impératif de respecter les préconisations de conservation (températures, durées) définies par les fabricants des aliments.¤au moindre doute sur la qualité sanitaire d'un produit (aspect, odeur...), il convient de ne pas le consommer. la fabrication de conserves, que ce soit dans un cadre familial ou professionnel, nécessite des connaissances, un savoir-faire et des matériels adaptés.¤",
+      "conduites_a_tenir": [
+        "ne plus consommer"
+      ],
+      "distributeurs": "cf listing des points de vente ci joint",
+      "zone_geographique_de_vente": "france entière",
+      "modalites_de_compensation": "remboursement",
+      "date_publication": "2026-12-02T16:30:09+00:00",
+      "date_de_fin_de_la_procedure_de_rappel": null,
+      "lien_officiel": "https://rappel.conso.gouv.fr/fiche-rappel/24247/interne",
+      "lien_affichette": "https://rappel.conso.gouv.fr/affichettepdf/24247/interne",
+      "image": "https://rappel.conso.gouv.fr/image/cc749a64-f806-4059-b36f-449286642c1b.jpg",
+      "nature_juridique_rappel": "volontaire (sans arrêté préfectoral)",
+      "source_url": "https://rappel.conso.gouv.fr/fiche-rappel/24247/interne",
+      "verified_at": "2026-12-03T00:05:47.285Z",
+      "published_at": "2026-12-03T00:05:47.285Z"
+    },
     {
       "id": "24225",
       "rappel_guid": "7a1cbf66-bc77-4c70-908b-e008dac83157",
