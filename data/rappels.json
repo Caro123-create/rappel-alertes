@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T00:05:47.285Z",
+  "generated_at": "2026-12-04T02:57:31.222Z",
   "source": {
     "dataset": "rappelconso-v2-gtin-espaces",
     "api": "https://data.economie.gouv.fr/api/explore/v2.1/catalog/datasets/rappelconso-v2-gtin-espaces/records",
@@ -7,13 +7,13 @@
     "portal": "https://rappel.conso.gouv.fr/"
   },
   "publication_policy": "file d'attente : au plus 1 nouvelle(s) fiche(s) par jour UTC (published_at)",
-  "api_total_count": 19377,
-  "count": 69,
+  "api_total_count": 19386,
+  "count": 70,
   "categories": [
     {
       "name": "alimentation",
       "slug": "alimentation",
-      "count": 59
+      "count": 60
     },
     {
       "name": "bébés-enfants (hors alimentaire)",
@@ -42,6 +42,34 @@
     }
   ],
   "records": [
+    {
+      "id": "24255",
+      "rappel_guid": "7af9f4f2-4672-4f64-8881-639684d33050",
+      "numero_fiche": "2026-12-0028",
+      "libelle": "buchette cendre",
+      "marque_produit": "framages bach",
+      "modeles_ou_references": "buchette cendree 150gr",
+      "categorie_produit": "alimentation",
+      "sous_categorie_produit": "lait et produits laitiers",
+      "motif_rappel": "presence listeria monocytogenes",
+      "risques_encourus": "listeria monocytogenes (agent responsable de la listériose)",
+      "preconisations_sanitaires": "les personnes qui auraient consommé les « produits » mentionnés ci-dessus et qui présenteraient de la fièvre, isolée ou accompagnée de maux de tête, et des courbatures, sont invitées à consulter leur médecin traitant en lui signalant cette consommation.  des formes graves avec des complications neurologiques et des atteintes maternelles ou fœtales chez la femme enceinte peuvent également parfois survenir. les femmes enceintes ainsi que les personnes immunodéprimées et les personnes âgées doivent être particulièrement attentives à ces symptômes. la listériose est une maladie qui peut être grave et dont le délai d'incubation peut aller jusqu'à huit semaines.",
+      "conduites_a_tenir": [
+        "rapporter le produit au point de vente"
+      ],
+      "distributeurs": "leclerc",
+      "zone_geographique_de_vente": "france entière",
+      "modalites_de_compensation": "remboursement",
+      "date_publication": "2026-12-03T18:26:19+00:00",
+      "date_de_fin_de_la_procedure_de_rappel": null,
+      "lien_officiel": "https://rappel.conso.gouv.fr/fiche-rappel/24255/interne",
+      "lien_affichette": "https://rappel.conso.gouv.fr/affichettepdf/24255/interne",
+      "image": "https://rappel.conso.gouv.fr/image/ecdecf93-b0fc-4379-906b-db0912fa0cf5.jpg",
+      "nature_juridique_rappel": "volontaire (sans arrêté préfectoral)",
+      "source_url": "https://rappel.conso.gouv.fr/fiche-rappel/24255/interne",
+      "verified_at": "2026-12-04T02:57:31.222Z",
+      "published_at": "2026-12-04T02:57:31.222Z"
+    },
     {
       "id": "24247",
       "rappel_guid": "0a2efeee-b5e6-47bb-8459-3c00c1a96ca1",
