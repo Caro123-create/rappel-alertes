@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T03:16:28.559Z",
+  "generated_at": "2026-12-08T03:18:02.074Z",
   "source": {
     "dataset": "rappelconso-v2-gtin-espaces",
     "api": "https://data.economie.gouv.fr/api/explore/v2.1/catalog/datasets/rappelconso-v2-gtin-espaces/records",
@@ -7,8 +7,8 @@
     "portal": "https://rappel.conso.gouv.fr/"
   },
   "publication_policy": "file d'attente : au plus 1 nouvelle(s) fiche(s) par jour UTC (published_at)",
-  "api_total_count": 19416,
-  "count": 73,
+  "api_total_count": 19427,
+  "count": 74,
   "categories": [
     {
       "name": "alimentation",
@@ -26,13 +26,13 @@
       "count": 3
     },
     {
-      "name": "autres",
-      "slug": "autres",
-      "count": 1
-    },
-    {
       "name": "maison-habitat",
       "slug": "maison-habitat",
+      "count": 2
+    },
+    {
+      "name": "autres",
+      "slug": "autres",
       "count": 1
     },
     {
@@ -42,6 +42,35 @@
     }
   ],
   "records": [
+    {
+      "id": "24317",
+      "rappel_guid": "f150bf14-0356-4067-bd91-08df7a26ce4e",
+      "numero_fiche": "2026-12-0089",
+      "libelle": "fauteuil lyra faro gris",
+      "marque_produit": "progarden",
+      "modeles_ou_references": "fauteuil lyra faro gris - lot 11/25",
+      "categorie_produit": "maison-habitat",
+      "sous_categorie_produit": "mobilier",
+      "motif_rappel": "il y a un risque de casse des pieds pouvant entraîner une chute et des blessures.",
+      "risques_encourus": "blessures",
+      "preconisations_sanitaires": null,
+      "conduites_a_tenir": [
+        "ne plus utiliser le produit",
+        "rapporter le produit au point de vente"
+      ],
+      "distributeurs": "carrefour",
+      "zone_geographique_de_vente": "france entière",
+      "modalites_de_compensation": "remboursement",
+      "date_publication": "2026-12-07T17:52:29+00:00",
+      "date_de_fin_de_la_procedure_de_rappel": null,
+      "lien_officiel": "https://rappel.conso.gouv.fr/fiche-rappel/24317/interne",
+      "lien_affichette": "https://rappel.conso.gouv.fr/affichettepdf/24317/interne",
+      "image": "https://rappel.conso.gouv.fr/image/a635d710-e321-4996-b733-11975e470fad.jpg",
+      "nature_juridique_rappel": "volontaire (sans arrêté préfectoral)",
+      "source_url": "https://rappel.conso.gouv.fr/fiche-rappel/24317/interne",
+      "verified_at": "2026-12-08T03:18:02.074Z",
+      "published_at": "2026-12-08T03:18:02.074Z"
+    },
     {
       "id": "24296",
       "rappel_guid": "b4935ca0-3ab5-46f9-a204-cfb56a15397d",
