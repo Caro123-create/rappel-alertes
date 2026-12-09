@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T03:18:02.074Z",
+  "generated_at": "2026-12-09T03:15:56.625Z",
   "source": {
     "dataset": "rappelconso-v2-gtin-espaces",
     "api": "https://data.economie.gouv.fr/api/explore/v2.1/catalog/datasets/rappelconso-v2-gtin-espaces/records",
@@ -7,8 +7,8 @@
     "portal": "https://rappel.conso.gouv.fr/"
   },
   "publication_policy": "file d'attente : au plus 1 nouvelle(s) fiche(s) par jour UTC (published_at)",
-  "api_total_count": 19427,
-  "count": 74,
+  "api_total_count": 19434,
+  "count": 75,
   "categories": [
     {
       "name": "alimentation",
@@ -18,7 +18,7 @@
     {
       "name": "bébés-enfants (hors alimentaire)",
       "slug": "bebes-enfants-hors-alimentaire",
-      "count": 4
+      "count": 5
     },
     {
       "name": "appareils électriques, outils",
@@ -42,6 +42,35 @@
     }
   ],
   "records": [
+    {
+      "id": "24295",
+      "rappel_guid": "5f5401cc-3cf4-4f54-8b82-df546fe22ed4",
+      "numero_fiche": "2026-12-0068",
+      "libelle": "jouets shooting military equipment",
+      "marque_produit": "lg-imports nv",
+      "modeles_ou_references": "shooting military equipment 2653",
+      "categorie_produit": "bébés-enfants (hors alimentaire)",
+      "sous_categorie_produit": "jouets",
+      "motif_rappel": "risque d'étouffement par ingestion de cette ventouse.",
+      "risques_encourus": "suffocation",
+      "preconisations_sanitaires": null,
+      "conduites_a_tenir": [
+        "ne plus utiliser le produit",
+        "rapporter le produit au point de vente"
+      ],
+      "distributeurs": "bernard bimbiloterie sarl, pajeal sarl, coti jouets sarl, aniel eric",
+      "zone_geographique_de_vente": "france entière",
+      "modalites_de_compensation": "remboursement",
+      "date_publication": "2026-12-08T15:32:09+00:00",
+      "date_de_fin_de_la_procedure_de_rappel": null,
+      "lien_officiel": "https://rappel.conso.gouv.fr/fiche-rappel/24295/interne",
+      "lien_affichette": "https://rappel.conso.gouv.fr/affichettepdf/24295/interne",
+      "image": "https://rappel.conso.gouv.fr/image/22bdf0c4-100b-4adf-a9b2-5e64911b1cbf.jpg",
+      "nature_juridique_rappel": "volontaire (sans arrêté préfectoral)",
+      "source_url": "https://rappel.conso.gouv.fr/fiche-rappel/24295/interne",
+      "verified_at": "2026-12-09T03:15:56.625Z",
+      "published_at": "2026-12-09T03:15:56.625Z"
+    },
     {
       "id": "24317",
       "rappel_guid": "f150bf14-0356-4067-bd91-08df7a26ce4e",
