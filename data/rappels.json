@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T03:15:56.625Z",
+  "generated_at": "2026-12-10T03:15:36.807Z",
   "source": {
     "dataset": "rappelconso-v2-gtin-espaces",
     "api": "https://data.economie.gouv.fr/api/explore/v2.1/catalog/datasets/rappelconso-v2-gtin-espaces/records",
@@ -7,13 +7,13 @@
     "portal": "https://rappel.conso.gouv.fr/"
   },
   "publication_policy": "file d'attente : au plus 1 nouvelle(s) fiche(s) par jour UTC (published_at)",
-  "api_total_count": 19434,
-  "count": 75,
+  "api_total_count": 19450,
+  "count": 76,
   "categories": [
     {
       "name": "alimentation",
       "slug": "alimentation",
-      "count": 63
+      "count": 64
     },
     {
       "name": "bébés-enfants (hors alimentaire)",
@@ -42,6 +42,36 @@
     }
   ],
   "records": [
+    {
+      "id": "24321",
+      "rappel_guid": "07cfe448-2df0-4798-90ca-814602afafee",
+      "numero_fiche": "2026-12-0086",
+      "libelle": "ballotine belle époque / de dinde",
+      "marque_produit": "sans marque",
+      "modeles_ou_references": "ballotine belle époque / de dinde",
+      "categorie_produit": "alimentation",
+      "sous_categorie_produit": "viandes",
+      "motif_rappel": "présence listeria monocytogenes",
+      "risques_encourus": "listeria monocytogenes (agent responsable de la listériose)",
+      "preconisations_sanitaires": "les personnes qui auraient consommé les « produits » mentionnés ci-dessus et qui présenteraient de la fièvre, isolée ou accompagnée de maux de tête, et des courbatures, sont invitées à consulter leur médecin traitant en lui signalant cette consommation.  des formes graves avec des complications neurologiques et des atteintes maternelles ou fœtales chez la femme enceinte peuvent également parfois survenir. les femmes enceintes ainsi que les personnes immunodéprimées et les personnes âgées doivent être particulièrement attentives à ces symptômes. la listériose est une maladie qui peut être grave et dont le délai d'incubation peut aller jusqu'à huit semaines.",
+      "conduites_a_tenir": [
+        "ne plus consommer",
+        "ne plus utiliser le produit",
+        "contacter le point de vente"
+      ],
+      "distributeurs": "e.leclerc océane",
+      "zone_geographique_de_vente": "loire-atlantique (44)",
+      "modalites_de_compensation": "remboursement",
+      "date_publication": "2026-12-09T15:45:55+00:00",
+      "date_de_fin_de_la_procedure_de_rappel": null,
+      "lien_officiel": "https://rappel.conso.gouv.fr/fiche-rappel/24321/interne",
+      "lien_affichette": "https://rappel.conso.gouv.fr/affichettepdf/24321/interne",
+      "image": "https://rappel.conso.gouv.fr/image/298eff06-ed02-48a8-ba8e-de0ea22649cf.jpg",
+      "nature_juridique_rappel": "volontaire (sans arrêté préfectoral)",
+      "source_url": "https://rappel.conso.gouv.fr/fiche-rappel/24321/interne",
+      "verified_at": "2026-12-10T03:15:36.807Z",
+      "published_at": "2026-12-10T03:15:36.807Z"
+    },
     {
       "id": "24295",
       "rappel_guid": "5f5401cc-3cf4-4f54-8b82-df546fe22ed4",
