@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T03:15:36.807Z",
+  "generated_at": "2026-12-11T03:15:46.476Z",
   "source": {
     "dataset": "rappelconso-v2-gtin-espaces",
     "api": "https://data.economie.gouv.fr/api/explore/v2.1/catalog/datasets/rappelconso-v2-gtin-espaces/records",
@@ -7,13 +7,13 @@
     "portal": "https://rappel.conso.gouv.fr/"
   },
   "publication_policy": "file d'attente : au plus 1 nouvelle(s) fiche(s) par jour UTC (published_at)",
-  "api_total_count": 19450,
-  "count": 76,
+  "api_total_count": 19453,
+  "count": 77,
   "categories": [
     {
       "name": "alimentation",
       "slug": "alimentation",
-      "count": 64
+      "count": 65
     },
     {
       "name": "bébés-enfants (hors alimentaire)",
@@ -42,6 +42,34 @@
     }
   ],
   "records": [
+    {
+      "id": "24361",
+      "rappel_guid": "7200457d-8b97-49bd-bcd0-feebe2a8f7a0",
+      "numero_fiche": "2026-12-0132",
+      "libelle": "aoc touraine chenonceaux - 2024 - le cerf - domaine les braconniers",
+      "marque_produit": "aoc touraine chenonceaux - 2024 - le cerf - domaine les braconniers",
+      "modeles_ou_references": "l202407",
+      "categorie_produit": "alimentation",
+      "sous_categorie_produit": "alcool et vin",
+      "motif_rappel": "les bouteilles se cassent de façon aléatoire au niveau du goulot juste en dessous de la bague, cela provoque une sorte de sabrage. il y a risque d'éraflures, de coupures voir d'ingestion de morceaux de verre si la bouteille est consommée.",
+      "risques_encourus": "inertes (verre, métal, plastique, papier, textile…)|blessures",
+      "preconisations_sanitaires": "en raison du risque de blessures / effets indésirables suite à l'ingestion de ce produit, par précaution il est recommandé aux personnes qui détiendraient des produits appartenant au(x) lot(s) décrit(s) ci-dessus de ne pas les consommer.",
+      "conduites_a_tenir": [
+        "ne plus consommer"
+      ],
+      "distributeurs": "distributeurs en restauration, échantillons pour presse ou commerce, dégustation caveau de vente. un échantillon en belgique cf pj",
+      "zone_geographique_de_vente": "france entière",
+      "modalites_de_compensation": "remboursement|echange",
+      "date_publication": "2026-12-10T15:20:02+00:00",
+      "date_de_fin_de_la_procedure_de_rappel": null,
+      "lien_officiel": "https://rappel.conso.gouv.fr/fiche-rappel/24361/interne",
+      "lien_affichette": "https://rappel.conso.gouv.fr/affichettepdf/24361/interne",
+      "image": "https://rappel.conso.gouv.fr/image/23b1f8b5-d5c7-419b-8988-3967e235bf02.jpg",
+      "nature_juridique_rappel": "volontaire (sans arrêté préfectoral)",
+      "source_url": "https://rappel.conso.gouv.fr/fiche-rappel/24361/interne",
+      "verified_at": "2026-12-11T03:15:46.476Z",
+      "published_at": "2026-12-11T03:15:46.476Z"
+    },
     {
       "id": "24321",
       "rappel_guid": "07cfe448-2df0-4798-90ca-814602afafee",
