@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T03:20:35.706Z",
+  "generated_at": "2026-12-14T03:18:33.473Z",
   "source": {
     "dataset": "rappelconso-v2-gtin-espaces",
     "api": "https://data.economie.gouv.fr/api/explore/v2.1/catalog/datasets/rappelconso-v2-gtin-espaces/records",
@@ -8,12 +8,12 @@
   },
   "publication_policy": "file d'attente : au plus 1 nouvelle(s) fiche(s) par jour UTC (published_at)",
   "api_total_count": 19467,
-  "count": 79,
+  "count": 80,
   "categories": [
     {
       "name": "alimentation",
       "slug": "alimentation",
-      "count": 67
+      "count": 68
     },
     {
       "name": "bébés-enfants (hors alimentaire)",
@@ -100,6 +100,36 @@
       "source_url": "https://rappel.conso.gouv.fr/fiche-rappel/24388/interne",
       "verified_at": "2026-12-12T03:15:41.448Z",
       "published_at": "2026-12-12T03:15:41.448Z"
+    },
+    {
+      "id": "24377",
+      "rappel_guid": "15f4d3d3-d4d3-45ff-88be-d926996a3ad6",
+      "numero_fiche": "2026-12-0145",
+      "libelle": "noix de cajou crues",
+      "marque_produit": "le fourgon",
+      "modeles_ou_references": "noix de cajou crues 200g",
+      "categorie_produit": "alimentation",
+      "sous_categorie_produit": "noix et graines",
+      "motif_rappel": "suspicion de présence de morceaux de verre.",
+      "risques_encourus": "blessures",
+      "preconisations_sanitaires": null,
+      "conduites_a_tenir": [
+        "ne plus consommer",
+        "contacter le point de vente",
+        "détruire le produit"
+      ],
+      "distributeurs": "le fourgon ¤chronodrive",
+      "zone_geographique_de_vente": "france entière",
+      "modalites_de_compensation": "remboursement",
+      "date_publication": "2026-12-11T18:49:28+00:00",
+      "date_de_fin_de_la_procedure_de_rappel": null,
+      "lien_officiel": "https://rappel.conso.gouv.fr/fiche-rappel/24377/interne",
+      "lien_affichette": "https://rappel.conso.gouv.fr/affichettepdf/24377/interne",
+      "image": "https://rappel.conso.gouv.fr/image/8719ff71-6fb8-4a78-82d2-cc6e4afe141c.jpg",
+      "nature_juridique_rappel": "volontaire (sans arrêté préfectoral)",
+      "source_url": "https://rappel.conso.gouv.fr/fiche-rappel/24377/interne",
+      "verified_at": "2026-12-14T03:18:33.473Z",
+      "published_at": "2026-12-14T03:18:33.473Z"
     },
     {
       "id": "24361",
