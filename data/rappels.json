@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T03:18:33.473Z",
+  "generated_at": "2026-12-15T03:23:24.058Z",
   "source": {
     "dataset": "rappelconso-v2-gtin-espaces",
     "api": "https://data.economie.gouv.fr/api/explore/v2.1/catalog/datasets/rappelconso-v2-gtin-espaces/records",
@@ -7,8 +7,8 @@
     "portal": "https://rappel.conso.gouv.fr/"
   },
   "publication_policy": "file d'attente : au plus 1 nouvelle(s) fiche(s) par jour UTC (published_at)",
-  "api_total_count": 19467,
-  "count": 80,
+  "api_total_count": 19477,
+  "count": 81,
   "categories": [
     {
       "name": "alimentation",
@@ -23,7 +23,7 @@
     {
       "name": "appareils électriques, outils",
       "slug": "appareils-electriques-outils",
-      "count": 3
+      "count": 4
     },
     {
       "name": "maison-habitat",
@@ -42,6 +42,35 @@
     }
   ],
   "records": [
+    {
+      "id": "24391",
+      "rappel_guid": "229923ae-d773-485f-9458-c46cf3c9952f",
+      "numero_fiche": "2026-12-0159",
+      "libelle": "batterie pour système bose s1 pro et s1 pro +",
+      "marque_produit": "bose",
+      "modeles_ou_references": "batterie pour système bose s1 pro et s1 pro +",
+      "categorie_produit": "appareils électriques, outils",
+      "sous_categorie_produit": "appareils électriques, électroménager",
+      "motif_rappel": "les batteries s1 pro et s1 pro+ concernées (fournies avec les systèmes d'enceintes portables s1 pro et s1 pro+ et vendues séparément en tant qu'accessoires ou pièces de rechange) peuvent surchauffer et présenter un risque d'incendie.",
+      "risques_encourus": "incendie",
+      "preconisations_sanitaires": null,
+      "conduites_a_tenir": [
+        "ne plus utiliser le produit",
+        "détruire le produit"
+      ],
+      "distributeurs": "la liste des revendeurs agréés bose est jointe ci dessous",
+      "zone_geographique_de_vente": "france entière",
+      "modalites_de_compensation": "echange",
+      "date_publication": "2026-12-14T14:42:14+00:00",
+      "date_de_fin_de_la_procedure_de_rappel": null,
+      "lien_officiel": "https://rappel.conso.gouv.fr/fiche-rappel/24391/interne",
+      "lien_affichette": "https://rappel.conso.gouv.fr/affichettepdf/24391/interne",
+      "image": "https://rappel.conso.gouv.fr/image/ccf1bde3-f949-474c-ac08-615d69fd58fb.jpg",
+      "nature_juridique_rappel": "volontaire (sans arrêté préfectoral)",
+      "source_url": "https://rappel.conso.gouv.fr/fiche-rappel/24391/interne",
+      "verified_at": "2026-12-15T03:23:24.058Z",
+      "published_at": "2026-12-15T03:23:24.058Z"
+    },
     {
       "id": "24389",
       "rappel_guid": "2cd40e67-e857-4131-8f91-53182346da62",
