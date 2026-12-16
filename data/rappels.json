@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T03:23:24.058Z",
+  "generated_at": "2026-12-16T03:24:44.674Z",
   "source": {
     "dataset": "rappelconso-v2-gtin-espaces",
     "api": "https://data.economie.gouv.fr/api/explore/v2.1/catalog/datasets/rappelconso-v2-gtin-espaces/records",
@@ -8,12 +8,12 @@
   },
   "publication_policy": "file d'attente : au plus 1 nouvelle(s) fiche(s) par jour UTC (published_at)",
   "api_total_count": 19477,
-  "count": 81,
+  "count": 82,
   "categories": [
     {
       "name": "alimentation",
       "slug": "alimentation",
-      "count": 68
+      "count": 69
     },
     {
       "name": "bébés-enfants (hors alimentaire)",
@@ -70,6 +70,36 @@
       "source_url": "https://rappel.conso.gouv.fr/fiche-rappel/24391/interne",
       "verified_at": "2026-12-15T03:23:24.058Z",
       "published_at": "2026-12-15T03:23:24.058Z"
+    },
+    {
+      "id": "24394",
+      "rappel_guid": "cd9fa320-8afc-4d87-a28a-1aea1cfab3d1",
+      "numero_fiche": "2026-12-0162",
+      "libelle": "chiffonnade de poulet - l'original - casher",
+      "marque_produit": "beneli",
+      "modeles_ou_references": "chiffonnade de poulet - l'original - casher",
+      "categorie_produit": "alimentation",
+      "sous_categorie_produit": "viandes",
+      "motif_rappel": "présence de listeria monocytogenes",
+      "risques_encourus": "listeria monocytogenes (agent responsable de la listériose)",
+      "preconisations_sanitaires": "les personnes qui auraient consommé les « produits » mentionnés ci-dessus et qui présenteraient de la fièvre, isolée ou accompagnée de maux de tête, et des courbatures, sont invitées à consulter leur médecin traitant en lui signalant cette consommation.  des formes graves avec des complications neurologiques et des atteintes maternelles ou fœtales chez la femme enceinte peuvent également parfois survenir. les femmes enceintes ainsi que les personnes immunodéprimées et les personnes âgées doivent être particulièrement attentives à ces symptômes. la listériose est une maladie qui peut être grave et dont le délai d'incubation peut aller jusqu'à huit semaines.",
+      "conduites_a_tenir": [
+        "ne plus consommer",
+        "ne plus utiliser le produit",
+        "contacter le service consommateur"
+      ],
+      "distributeurs": "rhd, magasin de proximité",
+      "zone_geographique_de_vente": "france entière",
+      "modalites_de_compensation": "remboursement",
+      "date_publication": "2026-12-14T13:02:05+00:00",
+      "date_de_fin_de_la_procedure_de_rappel": null,
+      "lien_officiel": "https://rappel.conso.gouv.fr/fiche-rappel/24394/interne",
+      "lien_affichette": "https://rappel.conso.gouv.fr/affichettepdf/24394/interne",
+      "image": "https://rappel.conso.gouv.fr/image/e293bcaf-f89f-4227-9fbc-8a00b6486470.jpg",
+      "nature_juridique_rappel": "volontaire (sans arrêté préfectoral)",
+      "source_url": "https://rappel.conso.gouv.fr/fiche-rappel/24394/interne",
+      "verified_at": "2026-12-16T03:24:44.674Z",
+      "published_at": "2026-12-16T03:24:44.674Z"
     },
     {
       "id": "24389",
