@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T03:24:44.674Z",
+  "generated_at": "2026-12-17T03:19:56.211Z",
   "source": {
     "dataset": "rappelconso-v2-gtin-espaces",
     "api": "https://data.economie.gouv.fr/api/explore/v2.1/catalog/datasets/rappelconso-v2-gtin-espaces/records",
@@ -8,12 +8,12 @@
   },
   "publication_policy": "file d'attente : au plus 1 nouvelle(s) fiche(s) par jour UTC (published_at)",
   "api_total_count": 19477,
-  "count": 82,
+  "count": 83,
   "categories": [
     {
       "name": "alimentation",
       "slug": "alimentation",
-      "count": 69
+      "count": 70
     },
     {
       "name": "bébés-enfants (hors alimentaire)",
@@ -100,6 +100,34 @@
       "source_url": "https://rappel.conso.gouv.fr/fiche-rappel/24394/interne",
       "verified_at": "2026-12-16T03:24:44.674Z",
       "published_at": "2026-12-16T03:24:44.674Z"
+    },
+    {
+      "id": "24392",
+      "rappel_guid": "f95d3b8a-3940-4c2f-a1dd-d9f948f00da0",
+      "numero_fiche": "2026-12-0160",
+      "libelle": "poisson a soupe rouge 3kg med",
+      "marque_produit": "rigaill",
+      "modeles_ou_references": "poisson a soupe rouge 3kg med",
+      "categorie_produit": "alimentation",
+      "sous_categorie_produit": "produits de la pêche et d'aquaculture",
+      "motif_rappel": "présence de listéria monocytogenes",
+      "risques_encourus": "listeria monocytogenes (agent responsable de la listériose)",
+      "preconisations_sanitaires": "les personnes qui auraient consommé les « produits » mentionnés ci-dessus et qui présenteraient de la fièvre, isolée ou accompagnée de maux de tête, et des courbatures, sont invitées à consulter leur médecin traitant en lui signalant cette consommation.  des formes graves avec des complications neurologiques et des atteintes maternelles ou fœtales chez la femme enceinte peuvent également parfois survenir. les femmes enceintes ainsi que les personnes immunodéprimées et les personnes âgées doivent être particulièrement attentives à ces symptômes. la listériose est une maladie qui peut être grave et dont le délai d'incubation peut aller jusqu'à huit semaines.",
+      "conduites_a_tenir": [
+        "ne plus consommer"
+      ],
+      "distributeurs": "restaurateurs et supermarchés",
+      "zone_geographique_de_vente": "occitanie",
+      "modalites_de_compensation": "remboursement",
+      "date_publication": "2026-12-14T11:50:20+00:00",
+      "date_de_fin_de_la_procedure_de_rappel": null,
+      "lien_officiel": "https://rappel.conso.gouv.fr/fiche-rappel/24392/interne",
+      "lien_affichette": "https://rappel.conso.gouv.fr/affichettepdf/24392/interne",
+      "image": "https://rappel.conso.gouv.fr/image/8e911109-c46b-43fe-b0ae-451d4aa655c4.jpg",
+      "nature_juridique_rappel": "volontaire (sans arrêté préfectoral)",
+      "source_url": "https://rappel.conso.gouv.fr/fiche-rappel/24392/interne",
+      "verified_at": "2026-12-17T03:19:56.211Z",
+      "published_at": "2026-12-17T03:19:56.211Z"
     },
     {
       "id": "24389",
