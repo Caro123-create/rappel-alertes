@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T03:19:56.211Z",
+  "generated_at": "2026-12-18T03:23:22.198Z",
   "source": {
     "dataset": "rappelconso-v2-gtin-espaces",
     "api": "https://data.economie.gouv.fr/api/explore/v2.1/catalog/datasets/rappelconso-v2-gtin-espaces/records",
@@ -8,7 +8,7 @@
   },
   "publication_policy": "file d'attente : au plus 1 nouvelle(s) fiche(s) par jour UTC (published_at)",
   "api_total_count": 19477,
-  "count": 83,
+  "count": 84,
   "categories": [
     {
       "name": "alimentation",
@@ -31,13 +31,13 @@
       "count": 2
     },
     {
-      "name": "autres",
-      "slug": "autres",
-      "count": 1
-    },
-    {
       "name": "sports-loisirs",
       "slug": "sports-loisirs",
+      "count": 2
+    },
+    {
+      "name": "autres",
+      "slug": "autres",
       "count": 1
     }
   ],
@@ -128,6 +128,35 @@
       "source_url": "https://rappel.conso.gouv.fr/fiche-rappel/24392/interne",
       "verified_at": "2026-12-17T03:19:56.211Z",
       "published_at": "2026-12-17T03:19:56.211Z"
+    },
+    {
+      "id": "24238",
+      "rappel_guid": "e0bb9a01-81f1-4e95-b264-622c78295a28",
+      "numero_fiche": "2026-12-0012",
+      "libelle": "batterie lithium-ion du moteur hors-bord électrique temo·1000",
+      "marque_produit": "temo",
+      "modeles_ou_references": "temo·1000",
+      "categorie_produit": "sports-loisirs",
+      "sous_categorie_produit": "equipements de sports et de loisirs",
+      "motif_rappel": "à la suite d'une nouvelle analyse réglementaire, temo a identifié un défaut de justification de conformité pour un lot de 150 batteries temo·1000.",
+      "risques_encourus": "incendie",
+      "preconisations_sanitaires": null,
+      "conduites_a_tenir": [
+        "ne plus utiliser le produit",
+        "contacter le service consommateur"
+      ],
+      "distributeurs": "site internet temo ¤ad nautic, ¤uship, ¤cabesto¤svb",
+      "zone_geographique_de_vente": "france entière",
+      "modalites_de_compensation": "echange",
+      "date_publication": "2026-12-14T10:50:19+00:00",
+      "date_de_fin_de_la_procedure_de_rappel": null,
+      "lien_officiel": "https://rappel.conso.gouv.fr/fiche-rappel/24238/interne",
+      "lien_affichette": "https://rappel.conso.gouv.fr/affichettepdf/24238/interne",
+      "image": "https://rappel.conso.gouv.fr/image/12db2c54-019d-4baa-a31f-1d42b9579891.jpg",
+      "nature_juridique_rappel": "volontaire (sans arrêté préfectoral)",
+      "source_url": "https://rappel.conso.gouv.fr/fiche-rappel/24238/interne",
+      "verified_at": "2026-12-18T03:23:22.198Z",
+      "published_at": "2026-12-18T03:23:22.198Z"
     },
     {
       "id": "24389",
