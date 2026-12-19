@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T03:23:22.198Z",
+  "generated_at": "2026-12-19T03:25:24.175Z",
   "source": {
     "dataset": "rappelconso-v2-gtin-espaces",
     "api": "https://data.economie.gouv.fr/api/explore/v2.1/catalog/datasets/rappelconso-v2-gtin-espaces/records",
@@ -7,8 +7,8 @@
     "portal": "https://rappel.conso.gouv.fr/"
   },
   "publication_policy": "file d'attente : au plus 1 nouvelle(s) fiche(s) par jour UTC (published_at)",
-  "api_total_count": 19477,
-  "count": 84,
+  "api_total_count": 19479,
+  "count": 85,
   "categories": [
     {
       "name": "alimentation",
@@ -28,7 +28,7 @@
     {
       "name": "maison-habitat",
       "slug": "maison-habitat",
-      "count": 2
+      "count": 3
     },
     {
       "name": "sports-loisirs",
@@ -157,6 +157,35 @@
       "source_url": "https://rappel.conso.gouv.fr/fiche-rappel/24238/interne",
       "verified_at": "2026-12-18T03:23:22.198Z",
       "published_at": "2026-12-18T03:23:22.198Z"
+    },
+    {
+      "id": "24285",
+      "rappel_guid": "4747ffc5-582a-47e3-b633-cc5735260154",
+      "numero_fiche": "2026-12-0058",
+      "libelle": "vaporisateur d'ambiance spray jardin fleuri",
+      "marque_produit": "lampe du parfumeur",
+      "modeles_ou_references": "vaporisateur d'ambiance spray jardin fleuri 100 ml",
+      "categorie_produit": "maison-habitat",
+      "sous_categorie_produit": "produits chimiques",
+      "motif_rappel": "étiquetage non conforme : taille pictogramme, allergènes mentionnés et phrases de risques à modifier",
+      "risques_encourus": "incendie|risque chimique",
+      "preconisations_sanitaires": null,
+      "conduites_a_tenir": [
+        "ne plus utiliser le produit",
+        "contacter le service consommateur"
+      ],
+      "distributeurs": "dod parc industriel de la vert 9 rue des clouzeaux 44120 vertou¤findis desamais zc cap nord 03000 avermes",
+      "zone_geographique_de_vente": "france entière",
+      "modalites_de_compensation": "echange",
+      "date_publication": "2026-12-14T09:56:24+00:00",
+      "date_de_fin_de_la_procedure_de_rappel": null,
+      "lien_officiel": "https://rappel.conso.gouv.fr/fiche-rappel/24285/interne",
+      "lien_affichette": "https://rappel.conso.gouv.fr/affichettepdf/24285/interne",
+      "image": "https://rappel.conso.gouv.fr/image/9e2e4b6e-3db4-40e3-829c-4f451641fdca.jpg",
+      "nature_juridique_rappel": "volontaire (sans arrêté préfectoral)",
+      "source_url": "https://rappel.conso.gouv.fr/fiche-rappel/24285/interne",
+      "verified_at": "2026-12-19T03:25:24.175Z",
+      "published_at": "2026-12-19T03:25:24.175Z"
     },
     {
       "id": "24389",
