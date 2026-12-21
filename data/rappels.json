@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T03:24:48.986Z",
+  "generated_at": "2026-12-21T08:35:32.351Z",
   "source": {
     "dataset": "rappelconso-v2-gtin-espaces",
     "api": "https://data.economie.gouv.fr/api/explore/v2.1/catalog/datasets/rappelconso-v2-gtin-espaces/records",
@@ -8,12 +8,12 @@
   },
   "publication_policy": "file d'attente : au plus 1 nouvelle(s) fiche(s) par jour UTC (published_at)",
   "api_total_count": 19490,
-  "count": 86,
+  "count": 87,
   "categories": [
     {
       "name": "alimentation",
       "slug": "alimentation",
-      "count": 71
+      "count": 72
     },
     {
       "name": "bébés-enfants (hors alimentaire)",
@@ -305,6 +305,36 @@
       "source_url": "https://rappel.conso.gouv.fr/fiche-rappel/24377/interne",
       "verified_at": "2026-12-14T03:18:33.473Z",
       "published_at": "2026-12-14T03:18:33.473Z"
+    },
+    {
+      "id": "24378",
+      "rappel_guid": "f491cc5f-5799-41de-83a2-c3c4ef7db1f8",
+      "numero_fiche": "2026-12-0146",
+      "libelle": "céréales fourrées chocolat - noisette / muesli croustillant chocolat",
+      "marque_produit": "le fourgon",
+      "modeles_ou_references": "muesli croustillant au chocolat - 400g - le fourgon¤céréales fourrées au chocolat - 240g - le fourgon¤¤¤¤",
+      "categorie_produit": "alimentation",
+      "sous_categorie_produit": "céréales et produits de boulangerie",
+      "motif_rappel": "suspicion de présence de morceaux de verre",
+      "risques_encourus": "blessures",
+      "preconisations_sanitaires": null,
+      "conduites_a_tenir": [
+        "ne plus consommer",
+        "contacter le point de vente",
+        "détruire le produit"
+      ],
+      "distributeurs": "le fourgon¤chronodrive",
+      "zone_geographique_de_vente": "france entière",
+      "modalites_de_compensation": "remboursement",
+      "date_publication": "2026-12-11T18:32:54+00:00",
+      "date_de_fin_de_la_procedure_de_rappel": null,
+      "lien_officiel": "https://rappel.conso.gouv.fr/fiche-rappel/24378/interne",
+      "lien_affichette": "https://rappel.conso.gouv.fr/affichettepdf/24378/interne",
+      "image": "https://rappel.conso.gouv.fr/image/9e2f0bbd-08c8-4685-bee5-c2af3f28a380.jpg",
+      "nature_juridique_rappel": "volontaire (sans arrêté préfectoral)",
+      "source_url": "https://rappel.conso.gouv.fr/fiche-rappel/24378/interne",
+      "verified_at": "2026-12-21T08:35:32.351Z",
+      "published_at": "2026-12-21T08:35:32.351Z"
     },
     {
       "id": "24361",
