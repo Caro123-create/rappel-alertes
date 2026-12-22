@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T08:35:32.351Z",
+  "generated_at": "2026-12-22T03:20:39.966Z",
   "source": {
     "dataset": "rappelconso-v2-gtin-espaces",
     "api": "https://data.economie.gouv.fr/api/explore/v2.1/catalog/datasets/rappelconso-v2-gtin-espaces/records",
@@ -7,8 +7,8 @@
     "portal": "https://rappel.conso.gouv.fr/"
   },
   "publication_policy": "file d'attente : au plus 1 nouvelle(s) fiche(s) par jour UTC (published_at)",
-  "api_total_count": 19490,
-  "count": 87,
+  "api_total_count": 19507,
+  "count": 88,
   "categories": [
     {
       "name": "alimentation",
@@ -18,7 +18,7 @@
     {
       "name": "bébés-enfants (hors alimentaire)",
       "slug": "bebes-enfants-hors-alimentaire",
-      "count": 5
+      "count": 6
     },
     {
       "name": "appareils électriques, outils",
@@ -42,6 +42,35 @@
     }
   ],
   "records": [
+    {
+      "id": "24435",
+      "rappel_guid": "962f8864-7250-4a10-9498-2c468d37da89",
+      "numero_fiche": "2026-12-0203",
+      "libelle": "emoji fluffy stacked series 2 – cat 4",
+      "marque_produit": "unis",
+      "modeles_ou_references": "emoji fluffy stacked – cat 4  - series 1, 2 et 3",
+      "categorie_produit": "bébés-enfants (hors alimentaire)",
+      "sous_categorie_produit": "jouets",
+      "motif_rappel": "risque d'ingestion lié aux éléments métalliques du porte-clés.",
+      "risques_encourus": "étouffement",
+      "preconisations_sanitaires": null,
+      "conduites_a_tenir": [
+        "ne plus utiliser le produit",
+        "détruire le produit"
+      ],
+      "distributeurs": "avranches automatic",
+      "zone_geographique_de_vente": "france entière",
+      "modalites_de_compensation": "remboursement",
+      "date_publication": "2026-12-21T18:43:26+00:00",
+      "date_de_fin_de_la_procedure_de_rappel": null,
+      "lien_officiel": "https://rappel.conso.gouv.fr/fiche-rappel/24435/interne",
+      "lien_affichette": "https://rappel.conso.gouv.fr/affichettepdf/24435/interne",
+      "image": "https://rappel.conso.gouv.fr/image/23a937d5-cafd-4a49-90fb-e313b17662ac.jpg",
+      "nature_juridique_rappel": "volontaire (sans arrêté préfectoral)",
+      "source_url": "https://rappel.conso.gouv.fr/fiche-rappel/24435/interne",
+      "verified_at": "2026-12-22T03:20:39.966Z",
+      "published_at": "2026-12-22T03:20:39.966Z"
+    },
     {
       "id": "24391",
       "rappel_guid": "229923ae-d773-485f-9458-c46cf3c9952f",
