@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T03:20:39.966Z",
+  "generated_at": "2026-12-23T03:17:28.266Z",
   "source": {
     "dataset": "rappelconso-v2-gtin-espaces",
     "api": "https://data.economie.gouv.fr/api/explore/v2.1/catalog/datasets/rappelconso-v2-gtin-espaces/records",
@@ -7,13 +7,13 @@
     "portal": "https://rappel.conso.gouv.fr/"
   },
   "publication_policy": "file d'attente : au plus 1 nouvelle(s) fiche(s) par jour UTC (published_at)",
-  "api_total_count": 19507,
-  "count": 88,
+  "api_total_count": 19522,
+  "count": 89,
   "categories": [
     {
       "name": "alimentation",
       "slug": "alimentation",
-      "count": 72
+      "count": 73
     },
     {
       "name": "bébés-enfants (hors alimentaire)",
@@ -42,6 +42,36 @@
     }
   ],
   "records": [
+    {
+      "id": "24458",
+      "rappel_guid": "2b0fe218-c429-4205-b2d8-a97306e35f25",
+      "numero_fiche": "2026-12-0225",
+      "libelle": "rôti de porc orloff",
+      "marque_produit": "auchan",
+      "modeles_ou_references": "rôti de porc orloff",
+      "categorie_produit": "alimentation",
+      "sous_categorie_produit": "viandes",
+      "motif_rappel": "suite à présence de salmonella spp",
+      "risques_encourus": "salmonella spp (agent responsable de la salmonellose)",
+      "preconisations_sanitaires": "les toxi-infections alimentaires causées par les salmonelles se traduisent par des troubles gastro-intestinaux (diarrhée, vomissements) d'apparition brutale souvent accompagnés de fièvre et de maux de tête qui surviennent généralement 6h à 72h après la consommation des produits contaminés.  ces symptômes peuvent être plus prononcés chez les jeunes enfants, les femmes enceintes, les sujets immunodéprimés et les personnes âgées. les personnes qui auraient consommé ces produits et qui présenteraient ces symptômes sont invitées à consulter leur médecin traitant en lui signalant cette consommation. en l'absence de symptômes dans les 7 jours après la consommation des produits concernés, il est inutile de s'inquiéter et de consulter un médecin. si le produit doit subir une cuisson avant consommation : la cuisson à cœur des produits (œufs durs, pâtisseries, viandes de volailles…) à +65°c permet de détruire ces bactéries et de prévenir les conséquences d'une telle contamination.",
+      "conduites_a_tenir": [
+        "ne plus consommer",
+        "rapporter le produit au point de vente",
+        "contacter le service consommateur"
+      ],
+      "distributeurs": "uniquement l'hyper de poitiers sud",
+      "zone_geographique_de_vente": "vienne (86)",
+      "modalites_de_compensation": "remboursement",
+      "date_publication": "2026-12-22T18:36:47+00:00",
+      "date_de_fin_de_la_procedure_de_rappel": null,
+      "lien_officiel": "https://rappel.conso.gouv.fr/fiche-rappel/24458/interne",
+      "lien_affichette": "https://rappel.conso.gouv.fr/affichettepdf/24458/interne",
+      "image": "https://rappel.conso.gouv.fr/image/a41c501b-b845-4ed2-b154-b4dcbd7f9300.jpg",
+      "nature_juridique_rappel": "volontaire (sans arrêté préfectoral)",
+      "source_url": "https://rappel.conso.gouv.fr/fiche-rappel/24458/interne",
+      "verified_at": "2026-12-23T03:17:28.266Z",
+      "published_at": "2026-12-23T03:17:28.266Z"
+    },
     {
       "id": "24435",
       "rappel_guid": "962f8864-7250-4a10-9498-2c468d37da89",
