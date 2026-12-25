@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T03:16:48.717Z",
+  "generated_at": "2026-12-25T03:22:30.177Z",
   "source": {
     "dataset": "rappelconso-v2-gtin-espaces",
     "api": "https://data.economie.gouv.fr/api/explore/v2.1/catalog/datasets/rappelconso-v2-gtin-espaces/records",
@@ -7,8 +7,8 @@
     "portal": "https://rappel.conso.gouv.fr/"
   },
   "publication_policy": "file d'attente : au plus 1 nouvelle(s) fiche(s) par jour UTC (published_at)",
-  "api_total_count": 19531,
-  "count": 90,
+  "api_total_count": 19554,
+  "count": 91,
   "categories": [
     {
       "name": "alimentation",
@@ -18,7 +18,7 @@
     {
       "name": "bébés-enfants (hors alimentaire)",
       "slug": "bebes-enfants-hors-alimentaire",
-      "count": 6
+      "count": 7
     },
     {
       "name": "appareils électriques, outils",
@@ -42,6 +42,35 @@
     }
   ],
   "records": [
+    {
+      "id": "24450",
+      "rappel_guid": "c1fe250a-10a7-455b-aba3-ba3aaa5e722b",
+      "numero_fiche": "2026-12-0217",
+      "libelle": "deguisement enfant citrouille",
+      "marque_produit": "c'party",
+      "modeles_ou_references": "10000276275 (taille 12 - 24 mois)¤10000276316 (taille 6 - 12 mois)",
+      "categorie_produit": "bébés-enfants (hors alimentaire)",
+      "sous_categorie_produit": "jouets",
+      "motif_rappel": "non conformité aux normes en71-1 et en71-3",
+      "risques_encourus": "étouffement|risque chimique",
+      "preconisations_sanitaires": null,
+      "conduites_a_tenir": [
+        "ne plus utiliser le produit",
+        "rapporter le produit au point de vente"
+      ],
+      "distributeurs": "la foir'fouille",
+      "zone_geographique_de_vente": "france entière",
+      "modalites_de_compensation": "remboursement",
+      "date_publication": "2026-12-24T14:13:06+00:00",
+      "date_de_fin_de_la_procedure_de_rappel": null,
+      "lien_officiel": "https://rappel.conso.gouv.fr/fiche-rappel/24450/interne",
+      "lien_affichette": "https://rappel.conso.gouv.fr/affichettepdf/24450/interne",
+      "image": "https://rappel.conso.gouv.fr/image/811d22db-ba8e-4a42-b3e4-84dc17f3d822.jpg",
+      "nature_juridique_rappel": "volontaire (sans arrêté préfectoral)",
+      "source_url": "https://rappel.conso.gouv.fr/fiche-rappel/24450/interne",
+      "verified_at": "2026-12-25T03:22:30.177Z",
+      "published_at": "2026-12-25T03:22:30.177Z"
+    },
     {
       "id": "24482",
       "rappel_guid": "af37ee0d-c510-42c6-9845-c9459c714370",
