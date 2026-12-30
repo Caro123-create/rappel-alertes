@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T03:20:51.689Z",
+  "generated_at": "2026-12-30T03:16:34.404Z",
   "source": {
     "dataset": "rappelconso-v2-gtin-espaces",
     "api": "https://data.economie.gouv.fr/api/explore/v2.1/catalog/datasets/rappelconso-v2-gtin-espaces/records",
@@ -7,8 +7,8 @@
     "portal": "https://rappel.conso.gouv.fr/"
   },
   "publication_policy": "file d'attente : au plus 1 nouvelle(s) fiche(s) par jour UTC (published_at)",
-  "api_total_count": 19586,
-  "count": 95,
+  "api_total_count": 19597,
+  "count": 96,
   "categories": [
     {
       "name": "alimentation",
@@ -28,7 +28,7 @@
     {
       "name": "maison-habitat",
       "slug": "maison-habitat",
-      "count": 3
+      "count": 4
     },
     {
       "name": "sports-loisirs",
@@ -42,6 +42,35 @@
     }
   ],
   "records": [
+    {
+      "id": "24526",
+      "rappel_guid": "e53a23e7-ec5b-4428-adf4-7e2aad4d7934",
+      "numero_fiche": "2026-12-0293",
+      "libelle": "bougies gourmandes parfumées en mugs de noël",
+      "marque_produit": "lauvelas candle",
+      "modeles_ou_references": "mugs de noël, deux formats, tous parfums concernés",
+      "categorie_produit": "maison-habitat",
+      "sous_categorie_produit": "articles de décoration",
+      "motif_rappel": "défaut de combustion des bougies gourmandes pouvant entraîner une extinction de la mèche et une flamme anormalement élevée lors du rallumage, présentant un risque de brûlure et d'incendie.",
+      "risques_encourus": "incendie",
+      "preconisations_sanitaires": null,
+      "conduites_a_tenir": [
+        "ne plus utiliser le produit",
+        "contacter le service consommateur"
+      ],
+      "distributeurs": "lauvelas candle – vente directe par la fabricante sur les marchés de noël de poses et d'évreux.",
+      "zone_geographique_de_vente": "eure (27)",
+      "modalites_de_compensation": "remboursement|echange",
+      "date_publication": "2026-12-29T15:57:50+00:00",
+      "date_de_fin_de_la_procedure_de_rappel": null,
+      "lien_officiel": "https://rappel.conso.gouv.fr/fiche-rappel/24526/interne",
+      "lien_affichette": "https://rappel.conso.gouv.fr/affichettepdf/24526/interne",
+      "image": "https://rappel.conso.gouv.fr/image/34edf286-40cc-4083-bbb3-a5ef6d8e4295.jpg",
+      "nature_juridique_rappel": "volontaire (sans arrêté préfectoral)",
+      "source_url": "https://rappel.conso.gouv.fr/fiche-rappel/24526/interne",
+      "verified_at": "2026-12-30T03:16:34.404Z",
+      "published_at": "2026-12-30T03:16:34.404Z"
+    },
     {
       "id": "24498",
       "rappel_guid": "088b6ecc-20c3-4b7d-ae44-2d121b7456b2",
