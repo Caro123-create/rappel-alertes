@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T03:18:22.933Z",
+  "generated_at": "2027-01-01T03:22:45.099Z",
   "source": {
     "dataset": "rappelconso-v2-gtin-espaces",
     "api": "https://data.economie.gouv.fr/api/explore/v2.1/catalog/datasets/rappelconso-v2-gtin-espaces/records",
@@ -7,13 +7,13 @@
     "portal": "https://rappel.conso.gouv.fr/"
   },
   "publication_policy": "file d'attente : au plus 1 nouvelle(s) fiche(s) par jour UTC (published_at)",
-  "api_total_count": 19604,
-  "count": 97,
+  "api_total_count": 19609,
+  "count": 98,
   "categories": [
     {
       "name": "alimentation",
       "slug": "alimentation",
-      "count": 79
+      "count": 80
     },
     {
       "name": "bébés-enfants (hors alimentaire)",
@@ -42,6 +42,34 @@
     }
   ],
   "records": [
+    {
+      "id": "24547",
+      "rappel_guid": "ba101f90-6e36-4524-8a53-80840b33a669",
+      "numero_fiche": "2026-12-0311",
+      "libelle": "saint-nectaire laitier",
+      "marque_produit": "nos regions ont du talent",
+      "modeles_ou_references": "saint nectaire aop laitier nrt",
+      "categorie_produit": "alimentation",
+      "sous_categorie_produit": "lait et produits laitiers",
+      "motif_rappel": "listeria monocytogenes",
+      "risques_encourus": "listeria monocytogenes (agent responsable de la listériose)",
+      "preconisations_sanitaires": "les personnes qui auraient consommé les « produits » mentionnés ci-dessus et qui présenteraient de la fièvre, isolée ou accompagnée de maux de tête, et des courbatures, sont invitées à consulter leur médecin traitant en lui signalant cette consommation.  des formes graves avec des complications neurologiques et des atteintes maternelles ou fœtales chez la femme enceinte peuvent également parfois survenir. les femmes enceintes ainsi que les personnes immunodéprimées et les personnes âgées doivent être particulièrement attentives à ces symptômes. la listériose est une maladie qui peut être grave et dont le délai d'incubation peut aller jusqu'à huit semaines.",
+      "conduites_a_tenir": [
+        "ne plus consommer"
+      ],
+      "distributeurs": "leclerc vitrolles",
+      "zone_geographique_de_vente": "france entière",
+      "modalites_de_compensation": "remboursement",
+      "date_publication": "2026-12-31T18:27:53+00:00",
+      "date_de_fin_de_la_procedure_de_rappel": null,
+      "lien_officiel": "https://rappel.conso.gouv.fr/fiche-rappel/24547/interne",
+      "lien_affichette": "https://rappel.conso.gouv.fr/affichettepdf/24547/interne",
+      "image": "https://rappel.conso.gouv.fr/image/5add68a4-3c18-40e3-93f4-d80e96e41a7f.jpg",
+      "nature_juridique_rappel": "volontaire (sans arrêté préfectoral)",
+      "source_url": "https://rappel.conso.gouv.fr/fiche-rappel/24547/interne",
+      "verified_at": "2027-01-01T03:22:45.099Z",
+      "published_at": "2027-01-01T03:22:45.099Z"
+    },
     {
       "id": "24535",
       "rappel_guid": "310c5c02-f091-4d38-b58b-8e87b6293f04",
